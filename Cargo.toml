@@ -15,7 +15,7 @@ watermelon-pgp-jobs = { path = "crates/watermelon-pgp-jobs" }
 watermelon-pgp-web = { path = "crates/watermelon-pgp-web" }
 pgp = "0.21.1"
 rand = "0.8.6"
-rsa = "0.9"
+rsa = "0.10"
 smallvec = "1.16"
 bytes = "1"
 rusqlite = { version = "0.43", features = ["bundled"] }
